@@ -8,6 +8,13 @@ vim.g.lion_squeeze_spaces=1
 vim.g.better_whitespace_enabled=1
 vim.g.strip_whitespace_on_save=1
 
+-- language provider support
+vim.g.loaded_perl_provider=0
+vim.g.loaded_ruby_provider=0
+vim.g.loaded_node_provider=0
+vim.g.loaded_python_provider=0
+vim.g.loaded_python3_provider=0
+
 vim.o.number = true
 vim.o.ruler = true
 vim.o.wrap = false
